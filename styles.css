@@ -750,3 +750,5 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 
 /* Ancres de sections : compensation de l’en-tête fixe */
 #concept,#deroulement,#phototheque,#retours,#inscription { scroll-margin-top: 135px; }
+
+.network-links{display:block;margin-top:1rem}.network-links a{color:var(--forest);font-weight:750;text-underline-offset:4px}
