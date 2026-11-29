@@ -758,3 +758,5 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .carnets-qr img{width:320px!important;height:320px!important;max-width:100%;object-fit:contain}
 
 .offer-availability-note{margin:1.5rem 0 0;color:#536b64}.offer-availability-note a{color:var(--forest);font-weight:750}
+
+.launch-pricing-note{margin:1.25rem 0 0;color:#65736b;font-size:.92rem;line-height:1.5;max-width:900px}.launch-pricing-note + .legal-note{margin-top:.65rem}
