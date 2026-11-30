@@ -24,7 +24,7 @@
 
   <main id="contenu">
     <section class="carnets-hero" id="decouvrir">
-      <div class="carnets-hero-copy"><p class="eyebrow">Les Carnets du Bosquet</p><h1>Observer, dessiner,<br><em>raconter autrement.</em></h1><p class="intro">Des ateliers sensibles pour regarder un lieu avec attention, en faire une interprétation personnelle et garder une trace de ses découvertes.</p><div class="hero-actions"><a class="button primary" href="#concept">Découvrir le Carnet Café</a><a class="button secondary" href="#collectifs">Imaginer un atelier</a></div></div>
+      <div class="carnets-hero-copy"><p class="eyebrow">Les Carnets du Bosquet</p><h1>Observer, dessiner,<br><em>raconter autrement.</em></h1><p class="intro">Des ateliers sensibles pour regarder un lieu avec attention, en faire une interprétation personnelle et garder une trace de ses découvertes.</p><div class="hero-actions"><a class="button primary hero-concept-link" href="#concept">Découvrir le Carnet Café</a><a class="button secondary" href="#collectifs">Imaginer un atelier</a></div></div>
       <figure class="carnets-hero-visual"><img src="../images/carnets-bosquet-banner-v2.jpg" alt="Un carnet de voyage, des feutres et un café sur une terrasse parisienne"><figcaption>Un carnet est une invitation à ralentir.</figcaption></figure>
     </section>
 
@@ -58,6 +58,9 @@
     document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
     document.querySelectorAll('.testimonials').forEach(section=>{const track=section.querySelector('.testimonial-track');const prev=section.querySelector('.testimonial-prev');const next=section.querySelector('.testimonial-next');if(track&&prev&&next){const step=()=>Math.min(track.clientWidth*.85,360);prev.addEventListener('click',()=>track.scrollBy({left:-step(),behavior:'smooth'}));next.addEventListener('click',()=>track.scrollBy({left:step(),behavior:'smooth'}));}});
   
+    const conceptLink = document.querySelector(".hero-concept-link");
+    if (conceptLink) conceptLink.addEventListener("click", event => { event.preventDefault(); document.querySelector("#concept")?.scrollIntoView({behavior:"smooth", block:"start"}); });
+
     const activeUniverseTab = document.querySelector('.universe-tab.is-active');
     if (activeUniverseTab && nav) {
       activeUniverseTab.setAttribute('aria-expanded', 'false');
