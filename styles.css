@@ -762,3 +762,5 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .launch-pricing-note{margin:1.25rem 0 0;color:#65736b;font-size:.92rem;line-height:1.5;max-width:900px}.launch-pricing-note + .legal-note{margin-top:.65rem}
 
 .contact-email{display:flex;flex-direction:column;align-items:center;gap:.45rem}.contact-phone{color:var(--ink);font-weight:750;text-decoration:none}.contact-phone:hover{text-decoration:underline;text-underline-offset:4px}
+
+.contact-actions .contact-email{display:flex!important;flex-direction:column!important;align-items:center!important;gap:.45rem;width:max-content}.contact-actions .contact-phone{display:block}
