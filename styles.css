@@ -774,4 +774,4 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 
 .carnet-required{display:block;font:700 clamp(1.35rem,2.2vw,1.8rem)/1.25 Georgia,serif;color:#1f342d}.kit-price{font-weight:800;color:#1f342d;white-space:nowrap}
 
-.carnets-options{gap:.75rem}.carnet-required{font-size:clamp(1.35rem,2.2vw,1.8rem)}.kit-price{display:inline-block;margin-left:.2rem;font:700 clamp(1.45rem,2.6vw,2.1rem)/1 Georgia,serif;color:#1f342d;letter-spacing:-.03em}.kit-label{font-size:.92em;color:#65736b}.consumption-note{font-size:1.05rem;color:#1f342d}
+.carnets-options{gap:.75rem}.carnet-required{font-size:clamp(1.35rem,2.2vw,1.8rem)}.kit-price{display:inline;margin-left:.2rem;font:inherit;font-weight:800;color:#1f342d}.kit-label{font-size:.92em;color:#65736b}.consumption-note{font-size:1.05rem;color:#1f342d}
