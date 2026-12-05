@@ -771,3 +771,5 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .partner-offers{margin-top:1.5rem;padding:1.25rem 1.5rem;background:#f7f1e5;border:1px solid #ded7c9;border-radius:4px 18px 4px 18px}.partner-offers p:not(.eyebrow){margin:.4rem 0 1rem;color:#65736b}.partner-offer-actions{display:flex;flex-wrap:wrap;gap:.75rem}
 
 .carnet-required{display:block;font:600 1.25rem/1.35 Georgia,serif;color:#1f342d}
+
+.carnet-required{display:block;font:700 clamp(1.35rem,2.2vw,1.8rem)/1.25 Georgia,serif;color:#1f342d}.kit-price{font-weight:800;color:#1f342d;white-space:nowrap}
