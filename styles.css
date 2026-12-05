@@ -766,3 +766,6 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .contact-actions .contact-email{display:flex!important;flex-direction:column!important;align-items:center!important;gap:.45rem;width:max-content}.contact-actions .contact-phone{display:block}
 
 .carnets-options{display:grid;gap:.45rem;margin-top:1.5rem;padding:1.25rem 1.5rem;background:#dcefee;border-left:4px solid #2d634d;color:#536b64}.carnets-options strong{font:500 1.35rem Georgia,serif;color:#1f342d}.offer-detail{display:block;margin-top:-1.3rem;color:#65736b;font-size:.9rem}.billetweb-booking{margin-top:2rem;padding:1.5rem;background:#fffaf0;border:1px solid #ded7c9}.billetweb-booking .eyebrow{margin-bottom:1rem}.billetweb-booking .shop_frame{display:inline-flex;align-items:center;padding:13px 21px;border-radius:999px;color:#fff;background:var(--forest);font-weight:750;text-decoration:none}.booking-fallback{margin:1rem 0 0;color:#65736b;font-size:.9rem}.booking-fallback a{color:var(--forest);font-weight:750}
+
+
+.partner-offers{margin-top:1.5rem;padding:1.25rem 1.5rem;background:#f7f1e5;border:1px solid #ded7c9;border-radius:4px 18px 4px 18px}.partner-offers p:not(.eyebrow){margin:.4rem 0 1rem;color:#65736b}.partner-offer-actions{display:flex;flex-wrap:wrap;gap:.75rem}
