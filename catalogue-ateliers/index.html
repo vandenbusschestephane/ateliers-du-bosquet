@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ateliers : design et animation | Ateliers du Bosquet</title>
   <meta name="description" content="Conception, design et animation d’ateliers participatifs par Stéphane Vandenbussche.">
-  <link rel="stylesheet" href="../styles.css?v=20261208-carousel">
+  <link rel="stylesheet" href="../styles.css?v=20261208-gallery-stable">
 </head>
 <body class="workshops-page">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -59,6 +59,13 @@
     toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);});
     nav.addEventListener('click',e=>{if(e.target.closest('a')){toggle.setAttribute('aria-expanded','false');nav.classList.remove('open');}});
     document.addEventListener('click',e=>{if(!e.target.closest('.site-header')){toggle.setAttribute('aria-expanded','false');nav.classList.remove('open');}});
+
+    document.querySelectorAll('.workshop-gallery-carousel').forEach(carousel=>{
+      const track=carousel.querySelector('.session-scroll');
+      const step=()=>track.querySelector('figure')?.getBoundingClientRect().width + 24 || 300;
+      carousel.querySelector('.gallery-arrow-prev').addEventListener('click',()=>track.scrollBy({left:-step(),behavior:'smooth'}));
+      carousel.querySelector('.gallery-arrow-next').addEventListener('click',()=>track.scrollBy({left:step(),behavior:'smooth'}));
+    });
   </script>
 </body>
 </html>
