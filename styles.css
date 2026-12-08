@@ -864,3 +864,19 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
   .workshop-gallery-carousel .gallery-arrow-prev{left:.2rem!important}
   .workshop-gallery-carousel .gallery-arrow-next{right:.2rem!important}
 }
+
+/* Carrousel final : flèches sur tous les écrans, largeur mobile contenue */
+html,body{overflow-x:hidden!important}
+.workshop-gallery-carousel{position:relative!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow:hidden!important;padding:0 2.5rem!important}
+.workshop-gallery-carousel .session-scroll{width:100%!important;max-width:100%!important;min-width:0!important;overflow:hidden!important;scrollbar-width:none!important;padding:1rem 0 1.25rem!important}
+.workshop-gallery-carousel .session-scroll::-webkit-scrollbar{display:none!important}
+.workshop-gallery-carousel .gallery-arrow{position:absolute!important;top:50%!important;transform:translateY(-50%)!important;width:38px!important;height:38px!important;z-index:5!important}
+.workshop-gallery-carousel .gallery-arrow-prev{left:.25rem!important}.workshop-gallery-carousel .gallery-arrow-next{right:.25rem!important}
+@media(max-width:900px){
+ .workshop-accordion,.workshop-accordion summary,.workshop-accordion>div{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow:hidden!important}
+ .workshop-accordion summary{display:block!important;white-space:normal!important}
+ .workshop-accordion summary>span,.workshop-accordion summary>em{display:block!important;width:100%!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important}
+ .workshop-accordion>div{overflow-wrap:anywhere!important}
+ .workshop-gallery-carousel{padding:0 2.25rem!important}
+ .workshop-gallery-carousel .session-scroll figure{flex:0 0 min(78vw,320px)!important;width:min(78vw,320px)!important;min-width:min(78vw,320px)!important}
+}
