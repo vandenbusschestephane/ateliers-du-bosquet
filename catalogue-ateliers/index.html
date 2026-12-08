@@ -1,59 +1,64 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ateliers : design et animation | Ateliers du Bosquet</title>
-  <meta name="description" content="Conception, design et animation d’ateliers participatifs par Stéphane Vandenbussche.">
-  <link rel="stylesheet" href="../styles.css?v=20261208-stable-final">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Ateliers : design et animation | Ateliers du Bosquet</title>
+<meta content="Conception, design et animation d’ateliers participatifs par Stéphane Vandenbussche." name="description"/>
+<link href="../styles.css?v=20261208-stable-final" rel="stylesheet"/>
+<style>
+.bosquet-catalogue {display:block; width:100%; max-width:100%; min-width:0; box-sizing:border-box;}
+.bosquet-catalogue *, .bosquet-catalogue *::before, .bosquet-catalogue *::after {box-sizing:border-box; min-width:0;}
+.bosquet-index {display:flex; flex-wrap:wrap; gap:.65rem; margin:1.5rem 0;}
+.bosquet-index a {display:block; padding:.65rem 1rem; border:1px solid #71816a; border-radius:.5rem; color:inherit; overflow-wrap:anywhere;}
+.bosquet-atelier {display:block; width:100%; max-width:100%; padding:clamp(1rem,3vw,2rem); margin:0 0 1.5rem; border:1px solid #cbd4c7; border-radius:1rem; scroll-margin-top:8rem; overflow-wrap:anywhere;}
+.bosquet-atelier h3 {margin:0 0 .5rem; font-size:clamp(1.35rem,3vw,2rem); color:#466341;}
+.bosquet-duration {font-weight:600; margin:.25rem 0;}
+.bosquet-intro {font-weight:600; margin:.75rem 0;}
+.bosquet-atelier h4 {margin:1.5rem 0 .75rem;}
+.bosquet-photos {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; width:100%; max-width:100%;}
+.bosquet-photos[hidden], .bosquet-atelier h4[hidden] {display:none;}
+.bosquet-photos figure {display:block; width:100%; max-width:100%; margin:0;}
+.bosquet-photos a {display:block; width:100%;}
+.bosquet-photos img {display:block; width:100%; max-width:100%; height:auto; aspect-ratio:4/3; object-fit:contain; background:#f2f3ef; border-radius:.5rem;}
+.bosquet-photos figcaption {font-size:.9rem; margin-top:.4rem; overflow-wrap:anywhere;}
+@media(max-width:850px){.bosquet-photos{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){.bosquet-photos{grid-template-columns:minmax(0,1fr);}.bosquet-index{flex-direction:column;}}
+</style></head>
 <body class="workshops-page">
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <nav class="universe-switcher" aria-label="Changer d’univers">
-      <a class="universe-tab is-active" href="../" aria-label="Ateliers du Bosquet" title="Ateliers du Bosquet"><img src="../images/logo-ateliers-du-bosquet.png" alt=""><span class="visually-hidden">Ateliers du Bosquet</span></a>
-      <a class="universe-tab" href="../carnets-du-bosquet/" aria-label="Carnets du Bosquet" title="Carnets du Bosquet"><img src="../images/onglet-carnets-cafe-v4.png" alt=""><span class="visually-hidden">Carnets du Bosquet</span></a>
-      <a class="universe-tab" href="../mes-univers/" aria-label="Stéphane Vandenbussche" title="Stéphane Vandenbussche"><img src="../images/onglet-stephane-vdb-v3.png" alt=""><span class="visually-hidden">Stéphane Vandenbussche</span></a>
-    </nav>
-    <div class="header-socials" aria-label="Réseaux sociaux">
-      <a href="https://fr.linkedin.com/in/stephane-vandenbussche-ca-fg" target="_blank" rel="noopener" aria-label="Stéphane Vandenbussche sur LinkedIn">in</a>
-      <a href="https://www.instagram.com/lescarnetsdubosquet" target="_blank" rel="noopener" aria-label="Les Carnets du Bosquet sur Instagram">◎</a>
-      <a href="https://youtube.com/@stephanevandenbussche5948?si=8LLrgUr4F94VMkIB" target="_blank" rel="noopener" aria-label="Stéphane Vandenbussche sur YouTube">▶</a>
-    </div>
-    <a class="nav-cta header-cta" href="../#contact">Parlons-en</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><span aria-hidden="true">☰</span></button>
-    <nav id="navigation" aria-label="Navigation principale"><div class="nav-group">
-      <span class="nav-group-title">Les Ateliers du Bosquet</span>
-      <a href="../">Accueil</a><a href="../#prestations">Prestations</a><a href="./" aria-current="page">Ateliers : design et animation</a><a href="../#demarche">Ma démarche</a><a href="../#temoignages">Retours d’expérience</a><a href="../#tarifs">Tarifs</a>
-    </div></nav>
-  </header>
-
-  <main id="contenu">
-
-    <section class="workshops-section" id="formats" aria-labelledby="formats-title">
-      <div class="catalogue-heading-row"><div class="workshops-heading"><p class="eyebrow">Catalogue</p><h2 id="formats-title">Des ateliers conçus et rodés.</h2><p>Chaque fiche présente un atelier existant, avec sa durée et son intention.</p></div><div class="catalogue-note catalogue-note-compact"><strong>À proposer selon votre besoin</strong><p>Ces ateliers peuvent être vendus individuellement ou servir de base à un événement.</p></div></div>
-      <div class="workshop-accordions">
-        <div class="workshop-entry">
-          <details class="workshop-accordion" open><summary><span>Lâcher-prise Zentangle collectif</span><strong>45 à 120 minutes</strong><em>Explorer le geste, ralentir et accueillir l’imprévu ensemble.</em></summary><div><p>Et si le dessin nous aidait à lâcher un peu le contrôle&nbsp;? À partir de quelques motifs simples inspirés du Zentangle, chacun se laisse guider par le geste et par ce qui apparaît sur la feuille. Pas besoin de savoir dessiner&nbsp;: l’atelier met l’accent sur l’exploration et le plaisir de faire.</p><p>Au fil des propositions, les dessins se répondent et composent une création collective. Un moment pour ralentir, essayer et accueillir l’imprévu ensemble.</p><p class="workshop-duration-note">La durée varie en fonction du débriefing souhaité et du rapprochement avec d’autres sujets.</p></div></details><div class="session-scroll" aria-label="Photo de l’atelier"><figure><img src="../images/ateliers/agile-tour-laval-2026.jpg" alt="Agile Tour Laval — novembre 2026" loading="lazy"><figcaption>Agile Tour Laval — novembre 2026</figcaption></figure><figure><img src="../images/ateliers/agile-tour-suisse-2026.jpg" alt="Agile Tour Suisse — novembre 2026" loading="lazy"><figcaption>Agile Tour Suisse — novembre 2026</figcaption></figure><figure><img src="../images/ateliers/gribouille-academie-2024.jpg" alt="Gribouille Académie — 2024" loading="lazy"><figcaption>Gribouille Académie — 2024</figcaption></figure></div></div>
-        <div class="workshop-entry">
-          <details class="workshop-accordion"><summary><span>Pitch ta palette d’actions</span><strong>120 minutes</strong><em>Explorer sa manière d’agir et faire émerger de nouvelles pistes.</em></summary><div><p>Nous avons tous des façons d’agir, des réflexes et des ressources que nous ne voyons pas toujours nous-mêmes. Dans cet atelier, chacun explore sa «&nbsp;palette d’actions&nbsp;» avec l’aide du regard d’un binôme, puis la met en images et la présente au groupe.</p><p>Un temps pour prendre du recul sur sa pratique, découvrir ce que les autres perçoivent de nos forces et repartir avec de nouvelles pistes d’action et de pitch.</p></div></details></div>
-        <div class="workshop-entry">
-          <details class="workshop-accordion"><summary><span>Mario Kart collectif</span><strong>45 à 90 minutes</strong><em>Expérimenter la coopération, l’adaptation et les règles du jeu collectif.</em></summary><div><p>Et si, pour avancer ensemble, il fallait d’abord inventer les règles du jeu&nbsp;? Dans cette expérience inspirée de Mario Kart, les participants construisent progressivement un cadre commun et découvrent comment leurs décisions influencent la dynamique du groupe.</p><p>Un format court et ludique pour expérimenter la coopération, l’adaptation et les effets des règles que l’on se donne collectivement.</p><p class="workshop-duration-note">La durée varie en fonction du débriefing souhaité et du rapprochement avec d’autres sujets.</p></div></details></div>
-        <div class="workshop-entry">
-          <details class="workshop-accordion"><summary><span>Design d’atelier</span><strong>Durée à préciser</strong><em>Concevoir un atelier cohérent avec un objectif, un public et un contexte.</em></summary><div><p>Un atelier pour mettre au point une expérience participative, de la première intention jusqu’à son animation.</p><p class="workshop-duration-note">Ce format sera précisé à partir des exemples d’événements déjà accompagnés.</p></div></details></div>
-      </div>   </section>
-
-
-    <section class="workshops-section workshops-pricing" id="tarifs-ateliers" aria-labelledby="pricing-title">
-      <div class="workshops-heading"><p class="eyebrow">Repères tarifaires</p><h2 id="pricing-title">Une base à valider avant diffusion.</h2><p>La fiche tarifaire de référence indique 1 200 €/jour au tarif public et 600 €/jour pour les membres du Cercle du Bosquet pour la conception & facilitation d’atelier.</p></div>
-      <div class="pricing-reference"><div><span>Tarif public</span><strong>1 200 € / jour</strong></div><div><span>Membres du Cercle du Bosquet</span><strong>600 € / jour</strong><small>Réduction de 50 % pour les interventions ponctuelles.</small></div></div>
-      <a class="button primary workshops-pricing-cta" href="../#contact">Échanger sur un atelier</a>
-    </section>
-  </main>
-
-  <section class="workshops-next"><p class="eyebrow">Pour aller plus loin</p><h2>Un atelier à concevoir ensemble&nbsp;?</h2><a class="button primary" href="../#contact">Parlons de votre besoin</a></section>
-  <footer class="site-footer"><p>© Les Ateliers du Bosquet</p><a href="../">Retour au site principal</a></footer>
-  <script>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+<nav aria-label="Changer d’univers" class="universe-switcher">
+<a aria-label="Ateliers du Bosquet" class="universe-tab is-active" href="../" title="Ateliers du Bosquet"><img alt="" src="../images/logo-ateliers-du-bosquet.png"/><span class="visually-hidden">Ateliers du Bosquet</span></a>
+<a aria-label="Carnets du Bosquet" class="universe-tab" href="../carnets-du-bosquet/" title="Carnets du Bosquet"><img alt="" src="../images/onglet-carnets-cafe-v4.png"/><span class="visually-hidden">Carnets du Bosquet</span></a>
+<a aria-label="Stéphane Vandenbussche" class="universe-tab" href="../mes-univers/" title="Stéphane Vandenbussche"><img alt="" src="../images/onglet-stephane-vdb-v3.png"/><span class="visually-hidden">Stéphane Vandenbussche</span></a>
+</nav>
+<div aria-label="Réseaux sociaux" class="header-socials">
+<a aria-label="Stéphane Vandenbussche sur LinkedIn" href="https://fr.linkedin.com/in/stephane-vandenbussche-ca-fg" rel="noopener" target="_blank">in</a>
+<a aria-label="Les Carnets du Bosquet sur Instagram" href="https://www.instagram.com/lescarnetsdubosquet" rel="noopener" target="_blank">◎</a>
+<a aria-label="Stéphane Vandenbussche sur YouTube" href="https://youtube.com/@stephanevandenbussche5948?si=8LLrgUr4F94VMkIB" rel="noopener" target="_blank">▶</a>
+</div>
+<a class="nav-cta header-cta" href="../#contact">Parlons-en</a>
+<button aria-controls="navigation" aria-expanded="false" aria-label="Ouvrir le menu" class="menu-toggle"><span aria-hidden="true">☰</span></button>
+<nav aria-label="Navigation principale" id="navigation"><div class="nav-group">
+<span class="nav-group-title">Les Ateliers du Bosquet</span>
+<a href="../">Accueil</a><a href="../#prestations">Prestations</a><a aria-current="page" href="./">Ateliers : design et animation</a><a href="../#demarche">Ma démarche</a><a href="../#temoignages">Retours d’expérience</a><a href="../#tarifs">Tarifs</a>
+</div></nav>
+</header>
+<main id="contenu">
+<section aria-labelledby="formats-title" class="workshops-section" id="formats">
+<div class="catalogue-heading-row"><div class="workshops-heading"><p class="eyebrow">Catalogue</p><h2 id="formats-title">Des ateliers conçus et rodés.</h2><p>Chaque fiche présente un atelier existant, avec sa durée et son intention.</p></div><div class="catalogue-note catalogue-note-compact"><strong>À proposer selon votre besoin</strong><p>Ces ateliers peuvent être vendus individuellement ou servir de base à un événement.</p></div></div>
+<div class="bosquet-catalogue"><nav aria-label="Sommaire des ateliers" class="bosquet-index"><a href="#zentangle">Lâcher-prise Zentangle collectif</a><a href="#palette">Pitch ta palette d’actions</a><a href="#mario-kart">Mario Kart collectif</a><a href="#design">Design d’atelier</a></nav><article class="bosquet-atelier" id="zentangle"><h3>Lâcher-prise Zentangle collectif</h3><p class="bosquet-duration">45 à 120 minutes</p><p class="bosquet-intro">Explorer le geste, ralentir et accueillir l’imprévu ensemble.</p><div><p>Et si le dessin nous aidait à lâcher un peu le contrôle ? À partir de quelques motifs simples inspirés du Zentangle, chacun se laisse guider par le geste et par ce qui apparaît sur la feuille. Pas besoin de savoir dessiner : l’atelier met l’accent sur l’exploration et le plaisir de faire.</p><p>Au fil des propositions, les dessins se répondent et composent une création collective. Un moment pour ralentir, essayer et accueillir l’imprévu ensemble.</p><p class="workshop-duration-note">La durée varie en fonction du débriefing souhaité et du rapprochement avec d’autres sujets.</p></div><h4>Photothèque — ateliers déjà animés</h4><div class="bosquet-photos"><figure><a href="../images/ateliers/agile-tour-laval-2026.jpg" rel="noopener" target="_blank"><img alt="Agile Tour Laval — novembre 2026" loading="lazy" src="../images/ateliers/agile-tour-laval-2026.jpg"/></a><figcaption>Agile Tour Laval — novembre 2026</figcaption></figure><figure><a href="../images/ateliers/agile-tour-suisse-2026.jpg" rel="noopener" target="_blank"><img alt="Agile Tour Suisse — novembre 2026" loading="lazy" src="../images/ateliers/agile-tour-suisse-2026.jpg"/></a><figcaption>Agile Tour Suisse — novembre 2026</figcaption></figure><figure><a href="../images/ateliers/gribouille-academie-2024.jpg" rel="noopener" target="_blank"><img alt="Gribouille Académie — 2024" loading="lazy" src="../images/ateliers/gribouille-academie-2024.jpg"/></a><figcaption>Gribouille Académie — 2024</figcaption></figure></div></article><article class="bosquet-atelier" id="palette"><h3>Pitch ta palette d’actions</h3><p class="bosquet-duration">120 minutes</p><p class="bosquet-intro">Explorer sa manière d’agir et faire émerger de nouvelles pistes.</p><div><p>Nous avons tous des façons d’agir, des réflexes et des ressources que nous ne voyons pas toujours nous-mêmes. Dans cet atelier, chacun explore sa « palette d’actions » avec l’aide du regard d’un binôme, puis la met en images et la présente au groupe.</p><p>Un temps pour prendre du recul sur sa pratique, découvrir ce que les autres perçoivent de nos forces et repartir avec de nouvelles pistes d’action et de pitch.</p></div><h4 hidden="">Photothèque — ateliers déjà animés</h4><div class="bosquet-photos" hidden=""><!-- Ajouter ici les figures des événements lorsque les photos sont disponibles. --></div></article><article class="bosquet-atelier" id="mario-kart"><h3>Mario Kart collectif</h3><p class="bosquet-duration">45 à 90 minutes</p><p class="bosquet-intro">Expérimenter la coopération, l’adaptation et les règles du jeu collectif.</p><div><p>Et si, pour avancer ensemble, il fallait d’abord inventer les règles du jeu ? Dans cette expérience inspirée de Mario Kart, les participants construisent progressivement un cadre commun et découvrent comment leurs décisions influencent la dynamique du groupe.</p><p>Un format court et ludique pour expérimenter la coopération, l’adaptation et les effets des règles que l’on se donne collectivement.</p><p class="workshop-duration-note">La durée varie en fonction du débriefing souhaité et du rapprochement avec d’autres sujets.</p></div><h4 hidden="">Photothèque — ateliers déjà animés</h4><div class="bosquet-photos" hidden=""><!-- Ajouter ici les figures des événements lorsque les photos sont disponibles. --></div></article><article class="bosquet-atelier" id="design"><h3>Design d’atelier</h3><p class="bosquet-duration">Durée à préciser</p><p class="bosquet-intro">Concevoir un atelier cohérent avec un objectif, un public et un contexte.</p><div><p>Un atelier pour mettre au point une expérience participative, de la première intention jusqu’à son animation.</p><p class="workshop-duration-note">Ce format sera précisé à partir des exemples d’événements déjà accompagnés.</p></div><h4 hidden="">Photothèque — ateliers déjà animés</h4><div class="bosquet-photos" hidden=""><!-- Ajouter ici les figures des événements lorsque les photos sont disponibles. --></div></article></div> </section>
+<section aria-labelledby="pricing-title" class="workshops-section workshops-pricing" id="tarifs-ateliers">
+<div class="workshops-heading"><p class="eyebrow">Repères tarifaires</p><h2 id="pricing-title">Une base à valider avant diffusion.</h2><p>La fiche tarifaire de référence indique 1 200 €/jour au tarif public et 600 €/jour pour les membres du Cercle du Bosquet pour la conception &amp; facilitation d’atelier.</p></div>
+<div class="pricing-reference"><div><span>Tarif public</span><strong>1 200 € / jour</strong></div><div><span>Membres du Cercle du Bosquet</span><strong>600 € / jour</strong><small>Réduction de 50 % pour les interventions ponctuelles.</small></div></div>
+<a class="button primary workshops-pricing-cta" href="../#contact">Échanger sur un atelier</a>
+</section>
+</main>
+<section class="workshops-next"><p class="eyebrow">Pour aller plus loin</p><h2>Un atelier à concevoir ensemble ?</h2><a class="button primary" href="../#contact">Parlons de votre besoin</a></section>
+<footer class="site-footer"><p>© Les Ateliers du Bosquet</p><a href="../">Retour au site principal</a></footer>
+<script>
     const toggle=document.querySelector('.menu-toggle'), nav=document.querySelector('#navigation');
     document.documentElement.classList.add('js'); toggle.hidden=false;
     toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);});
