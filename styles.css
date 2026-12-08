@@ -848,3 +848,19 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .gallery-arrow{flex:0 0 38px;width:38px;height:38px;border:1px solid #2f624d;border-radius:50%;background:#fffaf0;color:#2f624d;font-size:1.25rem;line-height:1;cursor:pointer;z-index:2}
 .gallery-arrow:hover{background:#dcefee}
 @media(max-width:700px){.workshop-gallery-carousel{gap:.35rem}.gallery-arrow{flex-basis:32px;width:32px;height:32px;font-size:1rem}.workshop-gallery-carousel .session-scroll figure{flex-basis:calc(100vw - 120px)!important;width:calc(100vw - 120px)!important;min-width:calc(100vw - 120px)!important}}
+
+/* Correctif mobile du carrousel et du texte des fiches */
+.workshop-accordion summary span,.workshop-accordion summary em{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:normal!important}
+@media(max-width:700px){
+  .workshops-section{overflow-x:hidden!important}
+  .workshop-accordion{width:100%!important;max-width:100%!important;overflow:hidden!important}
+  .workshop-accordion summary{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow:hidden!important}
+  .workshop-accordion summary>span{display:block!important;width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important}
+  .workshop-accordion summary>em{width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important}
+  .workshop-accordion>div{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important}
+  .workshop-gallery-carousel{position:relative!important;display:block!important;width:100%!important;max-width:100%!important;overflow:hidden!important;padding:0 2.2rem!important;box-sizing:border-box!important}
+  .workshop-gallery-carousel .session-scroll{width:100%!important;max-width:100%!important;overflow:hidden!important;padding:1rem 0 1.25rem!important}
+  .workshop-gallery-carousel .gallery-arrow{position:absolute!important;top:50%!important;transform:translateY(-50%)!important;width:32px!important;height:32px!important;z-index:5!important}
+  .workshop-gallery-carousel .gallery-arrow-prev{left:.2rem!important}
+  .workshop-gallery-carousel .gallery-arrow-next{right:.2rem!important}
+}
