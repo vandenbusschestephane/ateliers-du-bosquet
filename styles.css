@@ -861,3 +861,13 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .carnets-page .gift-custom h3{font:600 clamp(1.25rem,2vw,1.6rem)/1.2 Georgia,serif;margin:0 0 .6rem;color:var(--forest-deep)}
 .carnets-page .gift-custom p{margin:.45rem 0;line-height:1.5}
 .carnets-page .gift-custom ul{margin:.35rem 0 .6rem;padding-left:1.3rem;line-height:1.5}
+
+/* Carnets — alignement des actions et montant libre en deux colonnes */
+.carnets-page .carnets-hero .hero-actions{gap:8px}
+.carnets-page .carnets-hero .hero-actions .button{padding:11px 12px;font-size:.85rem;white-space:nowrap}
+.carnets-page .gift-custom{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(16px,3vw,30px);align-items:center;max-width:none;margin-top:1.2rem}
+.carnets-page .gift-custom h3{font-size:clamp(1.1rem,1.7vw,1.35rem)}
+.carnets-page .gift-examples{background:var(--paper);border-radius:4px 14px 4px 14px;padding:12px 16px;font-size:.92em}
+.carnets-page .gift-examples p{margin:0 0 .35rem}
+.carnets-page .gift-examples ul{margin:0;padding-left:1.15rem}
+@media(max-width:700px){.carnets-page .gift-custom{grid-template-columns:1fr;gap:12px}.carnets-page .carnets-hero .hero-actions .button{white-space:normal}}
