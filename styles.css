@@ -851,3 +851,13 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .carnets-page .gift-validity{margin:1.5rem 0 0}
 .carnets-page .carnets-gifts .billetweb-booking{min-width:0}
 @media(max-width:700px){.carnets-page #reservation-seance,.carnets-page #bons-cadeaux{scroll-margin-top:160px}.carnets-page .carnets-gifts .billetweb-booking{padding:1rem}.carnets-page .carnets-gifts .offer-card{min-height:0}}
+
+/* Bons cadeaux — cartes compactes et montant libre */
+.carnets-page .carnets-gifts .offer-card{min-height:0;padding:clamp(16px,2.4vw,24px);justify-content:flex-start;gap:.35rem}
+.carnets-page .carnets-gifts .offer-card h3{font-size:clamp(1.25rem,2vw,1.7rem);margin:0;line-height:1.15}
+.carnets-page .carnets-gifts .offer-card p{margin:0;line-height:1.4}
+.carnets-page .carnets-gifts .offer-price{font-size:clamp(1.8rem,3.25vw,2.9rem);margin:.35rem 0 0;line-height:1.1}
+.carnets-page .gift-custom{margin-top:1.5rem;max-width:760px}
+.carnets-page .gift-custom h3{font:600 clamp(1.25rem,2vw,1.6rem)/1.2 Georgia,serif;margin:0 0 .6rem;color:var(--forest-deep)}
+.carnets-page .gift-custom p{margin:.45rem 0;line-height:1.5}
+.carnets-page .gift-custom ul{margin:.35rem 0 .6rem;padding-left:1.3rem;line-height:1.5}
