@@ -919,3 +919,37 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
   .carnets-page .universe-invitation-actions { display: grid; gap: 8px; }
   .carnets-page .universe-invitation-actions .button { width: 100%; text-align: center; justify-content: center; }
 }
+
+/* Carnets — seconde passe mobile, sections ciblées */
+@media (max-width:700px) {
+  .carnets-page #concept .carnets-pile img {width:70%;margin:0 auto;}
+  .carnets-page #concept .carnets-concept-layout {gap:10px;}
+  .carnets-page #concept .section-heading p:not(.eyebrow),
+  .carnets-page .places-description p,
+  .carnets-page .offer-intro-copy p:not(.eyebrow) {font-size:14px;line-height:1.4;margin:0 0 8px;}
+  .carnets-page #concept .carnets-intention-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px;}
+  .carnets-page #concept .carnets-intention-grid article {padding:8px 6px;min-width:0;}
+  .carnets-page #concept .carnets-intention-grid h3 {font-size:15px;margin:4px 0;}
+  .carnets-page #concept .carnets-intention-grid p {font-size:12px;line-height:1.35;margin:0;overflow-wrap:break-word;}
+  .carnets-page #phototheque .session-scroll figure {height:195px;}
+  .carnets-page #retours .testimonials-heading {gap:8px;margin-bottom:8px;padding-right:0;}
+  .carnets-page #retours .testimonial-heading-actions {flex-direction:row;align-items:center;gap:8px;margin:0;width:100%;justify-content:space-between;}
+  .carnets-page #retours .testimonial-invite {font-size:13px;line-height:1.3;text-align:left;margin:0;max-width:none;}
+  .carnets-page #retours .testimonial-arrow {width:44px;height:44px;}
+  .carnets-page #retours .testimonial-source {font-size:12px;line-height:1.3;margin:0 0 6px;}
+  .carnets-page #retours .testimonial-card blockquote {font-size:16px;line-height:1.35;margin:4px 0;}
+  .carnets-page .places-photo-grid img {height:80px;}
+  .carnets-page .places-photo-grid figcaption {font-size:13px;line-height:1.2;padding:4px 2px;}
+  .carnets-page .carnets-offer .offer-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px;}
+  .carnets-page .carnets-offer .offer-card {padding:10px;gap:5px;min-width:0;}
+  .carnets-page .carnets-offer .offer-card h3 {font-size:17px;line-height:1.15;margin:0;}
+  .carnets-page .carnets-offer .offer-card p:not(.offer-label) {font-size:13px;line-height:1.35;margin:0;}
+  .carnets-page .carnets-offer .offer-card .offer-price {font-size:23px;line-height:1.15;margin:4px 0 0;}
+  .carnets-page .carnets-offer .offer-detail {margin:0;line-height:1.3;font-size:12px;}
+  .carnets-page .carnets-options > article {padding:10px;gap:4px;}
+  .carnets-page .carnets-options article h3 {font-size:17px;line-height:1.2;margin:0;}
+  .carnets-page .carnets-options .kit-option-card p {font-size:14px;line-height:1.35;margin:0;}
+  .carnets-page .carnets-options .kit-option-card .kit-price {font-size:23px;margin:4px 0 0;}
+  .carnets-page .carnets-gifts > p:not(.eyebrow), .carnets-page .gift-custom p:not(.eyebrow) {font-size:14px;line-height:1.4;}
+  .carnets-page .gift-examples ul {font-size:13px;line-height:1.4;}
+}
