@@ -871,3 +871,51 @@ blockquote { margin: 0; font-family: Georgia,serif; font-size: 1.2rem; line-heig
 .carnets-page .gift-examples p{margin:0 0 .35rem}
 .carnets-page .gift-examples ul{margin:0;padding-left:1.15rem}
 @media(max-width:700px){.carnets-page .gift-custom{grid-template-columns:1fr;gap:12px}.carnets-page .carnets-hero .hero-actions .button{white-space:normal}}
+
+/* Carnets du Bosquet — optimisation smartphone, sans modification du menu */
+@media (max-width: 700px) {
+  .carnets-page main { font-size: 16px; line-height: 1.5; }
+  .carnets-page main > section { padding-block: 30px; padding-inline: 16px; }
+  .carnets-page main > .carnets-hero { width: auto; margin: 0; gap: 20px; }
+  .carnets-page main h1 { font-size: 32px; line-height: 1.12; margin: 8px 0 14px; }
+  .carnets-page main h2 { font-size: 28px; line-height: 1.12; margin: 8px 0 12px; white-space: normal; }
+  .carnets-page main h3 { font-size: 20px; line-height: 1.2; margin: 8px 0; }
+  .carnets-page main p:not(.eyebrow) { font-size: 16px; line-height: 1.5; }
+  .carnets-page main .eyebrow { font-size: 12px; line-height: 1.3; margin: 0 0 8px; }
+  .carnets-page main .section-heading { display: block; margin: 0 0 16px; gap: 10px; }
+  .carnets-page main .section-heading p:not(.eyebrow) { margin: 8px 0 0; }
+  .carnets-page .carnets-concept-layout, .carnets-page .carnets-process .process-layout, .carnets-page .carnets-collectifs, .carnets-page .carnets-qr, .carnets-page .carnets-universe-invitation { gap: 16px; grid-template-columns: minmax(0,1fr); }
+  .carnets-page .carnets-intention-grid { margin-top: 16px; gap: 10px; }
+  .carnets-page .carnets-intention-grid article { min-height: 0; padding: 14px; }
+  .carnets-page .carnets-intention-grid h3 { font-size: 20px; margin: 6px 0; }
+  .carnets-page .carnets-pile img { width: 100%; margin: 0; }
+  .carnets-page .places-photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-top: 16px; }
+  .carnets-page .places-photo-grid figure { padding: 5px; min-width: 0; }
+  .carnets-page .places-photo-grid img { height: 100px; }
+  .carnets-page .places-photo-grid figcaption { font-size: 14px; padding: 6px 3px; }
+  .carnets-page .testimonial-card { min-height: 0; padding: 16px; }
+  .carnets-page .testimonial-card blockquote { font-size: 17px; line-height: 1.45; margin: 10px 0; }
+  .carnets-page .testimonial-card footer { margin-top: 12px; padding-top: 12px; }
+  .carnets-page .testimonial-heading-actions { margin: 8px 0; gap: 10px; }
+  .carnets-page .offer-intro { margin-bottom: 16px; }
+  .carnets-page .offer-intro-copy p + p { margin-top: 8px; }
+  .carnets-page .carnets-offer .offer-grid { gap: 10px; }
+  .carnets-page .carnets-offer .offer-card, .carnets-page .carnets-gifts .offer-card, .carnets-page .carnets-options > article { min-height: 0; padding: 14px; gap: 6px; justify-content: flex-start; }
+  .carnets-page .carnets-offer .offer-card h3, .carnets-page .carnets-options article h3 { font-size: 20px; margin: 0 0 6px; }
+  .carnets-page .carnets-offer .offer-price, .carnets-page .carnets-gifts .offer-price, .carnets-page .carnets-options .kit-option-card .kit-price { font-size: 28px; margin: 8px 0 0; }
+  .carnets-page .carnets-options { gap: 10px; margin-top: 12px; }
+  .carnets-page .carnets-booking-actions { margin-top: 16px; gap: 8px; }
+  .carnets-page main .button { font-size: 15px; padding: 10px 14px; min-height: 44px; }
+  .carnets-page .billetweb-booking, .carnets-page .carnets-gifts .billetweb-booking { padding: 8px; margin-top: 16px; }
+  .carnets-page .carnets-gifts { padding: 12px; margin-top: 20px; }
+  .carnets-page .carnets-gifts h2 { font-size: 28px; }
+  .carnets-page .gift-custom { gap: 10px; margin-top: 12px; }
+  .carnets-page .gift-custom h3 { font-size: 20px; }
+  .carnets-page .gift-examples { padding: 10px; }
+  .carnets-page .gift-validity, .carnets-page .booking-fallback, .carnets-page .legal-note { margin-top: 12px; }
+  .carnets-page .partner-offers { padding: 12px; margin-top: 16px; }
+  .carnets-page .carnets-qr img { width: 160px!important; height: 160px!important; }
+  .carnets-page .collectif-note { transform: none; border-radius: 18px; padding: 16px; }
+  .carnets-page .universe-invitation-actions { display: grid; gap: 8px; }
+  .carnets-page .universe-invitation-actions .button { width: 100%; text-align: center; justify-content: center; }
+}
